@@ -1,0 +1,39 @@
+# Visual Studio user and IDE files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# .NET build outputs
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+publish/
+
+# Test and diagnostic output
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+*.log
+
+# Local package and publish files
+*.nupkg
+*.snupkg
+*.pubxml.user
+
+# Generated speech test files
+kitten-test.wav
+kitten-voice-*.wav
+scripture-tts.wav
+
+# Windows-generated files
+Thumbs.db
+Desktop.ini
+
+# Keep ONNX models, voice embeddings, tokens, phonemizer data,
+# resources and third-party licenses tracked under Assets/.
